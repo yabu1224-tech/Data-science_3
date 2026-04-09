@@ -1,0 +1,14 @@
+import pandas as pd
+
+data = {
+    'Flight_ID': ['ET101', 'ET102', 'ET103', 'ET104', 'ET105', 'ET106', 'ET107', 'ET108', 'ET109', 'ET110', 'ET111', 'ET112', 'ET113', 'ET114', 'ET115'],
+    'Destination': ['Nairobi', 'Dubai', 'London', 'Paris', 'Tokyo', 'Lagos', 'Cairo', 'Mumbai', 'New York', 'Rome', 'Berlin', 'Seoul', 'Sydney', 'Bangkok', 'Toronto'],
+    'Departure_Delay_Min': [5, 0, 15, 0, 20, 10, 0, 45, 12, 0, 5, 30, 0, 8, 15],
+    'Fuel_Level_Percent': [95, 88, 92, 85, 99, 90, 87, 94, 91, 89, 96, 93, 86, 97, 84],
+    'Status': ['On Time', 'On Time', 'Delayed', 'On Time', 'Delayed', 'Delayed', 'On Time', 'Delayed', 'Delayed', 'On Time', 'On Time', 'Delayed', 'On Time', 'On Time', 'Delayed']
+}
+
+custom_index = [f"Row_{i}" for i in range(1, 16)]
+df = pd.DataFrame(data, index=custom_index)
+
+print(df)
